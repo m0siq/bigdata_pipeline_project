@@ -1,0 +1,7 @@
+"# Big Data PipeLine Project - Data Engineering"
+pyspark
+apache-airflow
+kafka-python
+pandas
+pyarrow
+
